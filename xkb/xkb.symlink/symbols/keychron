@@ -1,0 +1,25 @@
+default partial alphanumeric_keys modifier_keys
+xkb_symbols "basic" {
+    include "level3(ralt_switch)"
+
+    // [ Level1 (Base), Level2 (Shift), Level3 (RAlt), Level4 (RAlt+Shift) ]
+    key <FK09> {
+        type = "FOUR_LEVEL",
+        symbols[Group1] = [ Home, Home, F9, F9 ]
+    };
+
+    key <FK10> {
+        type = "FOUR_LEVEL",
+        symbols[Group1] = [ End, End, F10, F10 ]
+    };
+
+    key <FK11> {
+        type = "FOUR_LEVEL",
+        symbols[Group1] = [ Prior, Prior, F11, F11 ]
+    };
+
+    key <FK12> {
+        type = "FOUR_LEVEL",
+        symbols[Group1] = [ Next, Next, F12, F12 ]
+    };
+};
