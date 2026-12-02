@@ -10,6 +10,10 @@ if [ -f ~/.Xmodmap ]; then
 	xmodmap ~/.Xmodmap
 fi
 
+if [ -f ~/.xkb/keymap/default ];
+	setxkbmap && xkbcomp -I"$HOME/.xkb" "$HOME/.xkb/keymap/default" "$DISPLAY"
+fi
+
 if [ -f ~/.xinitlocalrc ]; then
 	. ~/.xinitlocalrc
 fi
