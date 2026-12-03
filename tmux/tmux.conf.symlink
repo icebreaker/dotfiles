@@ -2,6 +2,28 @@ set -g default-terminal tmux-256color
 set -as terminal-features ",*:cstyle"
 set -g allow-passthrough on
 
+set -s dark-theme-black default
+set -s dark-theme-white default
+set -s dark-theme-light-grey default
+set -s dark-theme-dark-grey default
+set -s dark-theme-green default
+set -s dark-theme-yellow default
+set -s dark-theme-red default
+set -s dark-theme-blue default
+set -s dark-theme-cyan default
+set -s dark-theme-magenta default
+
+set -s light-theme-black default
+set -s light-theme-white default
+set -s light-theme-light-grey default
+set -s light-theme-dark-grey default
+set -s light-theme-green default
+set -s light-theme-yellow default
+set -s light-theme-red default
+set -s light-theme-blue default
+set -s light-theme-cyan default
+set -s light-theme-magenta default
+
 set -g status on
 set -g status-style bg=colour235,fg=default,bold
 set -g status-interval 60
