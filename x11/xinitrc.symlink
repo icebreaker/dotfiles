@@ -10,7 +10,7 @@ if [ -f ~/.Xmodmap ]; then
 	xmodmap ~/.Xmodmap
 fi
 
-if [ -f ~/.xkb/keymap/default ];
+if [ -f ~/.xkb/keymap/default ]; then
 	setxkbmap && xkbcomp -I"$HOME/.xkb" "$HOME/.xkb/keymap/default" "$DISPLAY"
 fi
 
