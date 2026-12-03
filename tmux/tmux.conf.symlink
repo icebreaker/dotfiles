@@ -1,4 +1,6 @@
 set -g default-terminal tmux-256color
+set -as terminal-features ",*:cstyle"
+set -g allow-passthrough on
 
 set -g status on
 set -g status-style bg=colour235,fg=default,bold
@@ -10,6 +12,7 @@ set -g status-right "#[fg=default,bg=default] %a | %Y-%m-%d | %H:%M #[fg=default
 
 set -g window-status-format "#[fg=default,bg=default] #I #W "
 set -g window-status-current-format "#[fg=colour235,bg=colour250] #I #W #[fg=default,bg=default]"
+set -g window-status-current-style "none"
 set -g window-status-activity-style bold
 
 set -g mode-style fg=colour235,bg=colour250,bold
@@ -57,4 +60,4 @@ set -s escape-time 0
 
 set -g renumber-windows on
 
-# set -g mouse on
+set -g mouse off

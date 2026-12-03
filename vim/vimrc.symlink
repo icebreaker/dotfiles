@@ -92,7 +92,6 @@ set t_Co=256
 set term=xterm-256color
 
 if $TMUX =~ 'tmux'
-	set term=xterm-256color
 	nmap  <Home>
 	imap  <Home>
 	vmap  <Home>
